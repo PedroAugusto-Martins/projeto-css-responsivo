@@ -1,0 +1,51 @@
+/* Arquivo: _global.css */
+
+/* Um "Reset" simples para começar
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+body {
+  /* Usando nossas variáveis! */
+  font-family: var(--font-family-main);
+  font-size: var(--font-size-md);
+  line-height: 1.6;
+  color: var(--color-neutral-700);
+  background-color: var(--color-neutral-100);
+}
+
+/* Estabelecendo a Tipografia Hierárquica 
+*/
+h1 {
+  font-size: var(--font-size-xl);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-3x); /* Espaçamento */
+}
+
+h2 {
+  font-size: var(--font-size-lg);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-2x);
+}
+
+p {
+  margin-bottom: var(--space-2x);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

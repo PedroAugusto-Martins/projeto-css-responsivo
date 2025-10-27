@@ -1,0 +1,83 @@
+/* Arquivo: _responsive.css */
+
+/* ===== BREAKPOINT 1: Telas de Laptop (ex: 1200px) ===== */
+/* Nossas classes .col- (col-1, col-2, etc.) já funcionam aqui */
+
+/* ===== BREAKPOINT 2: Telas de Tablet (Paisagem) (ex: 1024px) ===== */
+@media (max-width: 1024px) {
+  .container {
+    width: 95%; /* Ocupa um pouco mais da tela */
+  }
+
+  /* No nosso exemplo de 3 cards, vamos fazer 2 ficarem
+     lado a lado e o terceiro ir para a linha de baixo */
+  .col-lg-6 { grid-column: span 6; }
+
+  /* Vamos ajustar o formulário */
+  .col-lg-12 { grid-column: span 12; }
+}
+/* ===== BREAKPOINT 3: Telas de Tablet (Retrato) (ex: 768px) ===== */
+@media (max-width: 768px) {
+
+  /* --- NAV HAMBÚRGUER ATIVADO --- */
+
+  /* 1. Esconde a navegação principal (desktop) */
+  .main-nav {
+    display: none; /* Escondido por padrão no mobile */
+    position: absolute;
+    top: 70px; /* Altura aproximada do header */
+    left: 0;
+    width: 100%;
+    background-color: var(--color-neutral-100);
+    border-bottom: 1px solid var(--color-neutral-500);
+    z-index: 100;
+  }
+
+  /* 2. Mostra o menu quando o JS adicionar a classe 'is-active' */
+  .main-nav.is-active {
+    display: block;
+  }
+
+  /* 3. Faz os links do menu ficarem verticais */
+  .main-nav > ul {
+    flex-direction: column;
+  }
+
+  .main-nav li {
+    margin-left: 0;
+    border-bottom: 1px solid var(--color-neutral-300);
+  }
+
+  .main-nav a {
+    display: block;
+    padding: var(--space-3x); /* Mais espaço para toque */
+  }
+
+  /* 4. Esconde o dropdown (submenu) por padrão */
+  .submenu {
+    display: none;
+    position: static; /* Remove o 'absolute' */
+    border: none;
+    min-width: 100%;
+    background-color: var(--color-neutral-300);
+  }
+
+  /* 5. Mostra o dropdown se o item pai for clicado/tocado
+     (o JS vai precisar de um ajuste para isso, mas
+     vamos focar no CSS por enquanto) 
+  */
+  .dropdown:hover .submenu {
+    display: block; /* Mantém o hover por enquanto */
+  }
+
+  /* 6. FINALMENTE: Mostra o botão hambúrguer */
+  .hamburger {
+    display: block; /* Aparece! */
+  }
+
+  /* --- FIM DA NAV --- */
+
+  /* --- AJUSTE DO GRID (Tablet) --- */
+  /* Faz os cards ocuparem 100% da largura */
+  .col-md-12 { grid-column: span 12; }
+}

@@ -1,0 +1,148 @@
+/* Arquivo: _components.css */
+
+/* ===== BOTÕES ===== 
+   Aqui cumprimos a regra de estados (hover, focus, active, disabled)
+*/
+.btn {
+  display: inline-block;
+  padding: var(--space-2x) var(--space-3x);
+  font-size: var(--font-size-md);
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: var(--space-1x); /* 8px */
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-neutral-100);
+}
+
+/* Estados Visuais */
+.btn-primary:hover {
+  background-color: #0056b3; /* Um tom mais escuro do azul primário */
+  transform: translateY(-2px);
+}
+.btn-primary:focus { /* Importante para acessibilidade */
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+.btn-primary:active {
+  transform: translateY(1px);
+}
+
+.btn-secondary {
+  background-color: var(--color-secondary);
+  color: var(--color-neutral-100);
+}
+.btn-secondary:hover {
+  background-color: #495057; /* Um tom mais escuro */
+  transform: translateY(-2px);
+}
+/* ... (você pode adicionar :focus e :active para o secundário também) ... */
+
+.btn:disabled {
+  background-color: var(--color-neutral-500);
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+
+/* ===== CARDS ===== */
+.card {
+  border: 1px solid var(--color-neutral-500);
+  border-radius: var(--space-1x);
+  overflow: hidden; /* Garante que a imagem não vaze */
+  background-color: var(--color-neutral-100);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card-image {
+  width: 100%;
+  height: 200px; /* Altura fixa para a imagem */
+  object-fit: cover; /* Faz a imagem cobrir o espaço sem distorcer */
+}
+
+.card-body {
+  padding: var(--space-3x); /* 24px */
+}
+
+.card-body h3 {
+  margin-top: var(--space-2x);
+  margin-bottom: var(--space-2x);
+}
+.card-body p {
+  margin-bottom: var(--space-3x);
+}
+
+
+/* ===== BADGES E TAGS ===== */
+.tag {
+  display: inline-block;
+  padding: calc(var(--space-1x) / 2) var(--space-2x);
+  font-size: var(--font-size-xs);
+  font-weight: bold;
+  border-radius: var(--space-1x);
+  background-color: var(--color-secondary);
+  color: var(--color-neutral-100);
+}
+
+.badge {
+  display: inline-block;
+  padding: var(--space-1x) var(--space-2x);
+  font-size: var(--font-size-sm);
+  border-radius: 4px;
+  margin-bottom: var(--space-1x);
+}
+.badge-success {
+  background-color: var(--color-accent); /* Verde */
+  color: var(--color-neutral-100);
+}
+.badge-danger {
+  background-color: #dc3545; /* Vermelho (pode adicionar às variáveis) */
+  color: var(--color-neutral-100);
+}
+.badge-warning {
+  background-color: #ffc107; /* Amarelo (pode adicionar às variáveis) */
+  color: var(--color-neutral-900);
+}
+
+
+/* ===== FORMULÁRIOS ESTILIZADOS ===== */
+.form-group {
+  margin-bottom: var(--space-3x);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: var(--space-1x);
+  font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+  width: 100%;
+  padding: var(--space-2x);
+  border: 1px solid var(--color-neutral-500);
+  border-radius: var(--space-1x);
+  font-size: var(--font-size-md);
+  font-family: var(--font-family-main);
+}
+
+/* Validação Visual */
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 5px rgba(0,123,255,0.5); /* Sombra azul primário */
+}
+
+/* Exemplo de validação (requer 'required' no HTML) */
+.form-group input:invalid:not(:placeholder-shown) {
+  border-color: #dc3545; /* Vermelho */
+}

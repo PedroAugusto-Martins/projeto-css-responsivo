@@ -1,0 +1,12 @@
+/* css/style.css */
+
+/* Este arquivo vai importar todos os outros. 
+   A ordem importa! As variáveis vêm primeiro. 
+*/
+
+@import url('_variables.css');
+@import url('_global.css');
+@import url('_layout.css');
+@import url('_navigation.css');
+@import url('_components.css');
+@import url('_responsive.css');

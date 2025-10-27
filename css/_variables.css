@@ -1,0 +1,35 @@
+/* Arquivo: _variables.css */
+
+:root {
+  /* PASSO 1: PALETA DE CORES (Mínimo 8)
+    Troque os códigos hex (#...) pelas cores que você escolheu.
+  */
+  --color-primary: #007bff;     /* Azul primário (exemplo) */
+  --color-secondary: #6c757d;   /* Cinza secundário (exemplo) */
+  --color-accent: #28a745;      /* Verde de destaque (exemplo) */
+
+  --color-neutral-100: #ffffff; /* Branco */
+  --color-neutral-300: #f8f9fa; /* Branco "sujo" / Fundo claro */
+  --color-neutral-500: #adb5bd; /* Cinza claro (bordas) */
+  --color-neutral-700: #495057; /* Texto normal */
+  --color-neutral-900: #212529; /* Títulos / Texto escuro */
+
+  /* PASSO 2: TIPOGRAFIA (Mínimo 5 tamanhos)
+    Você pode adicionar sua fonte do Google Fonts aqui
+  */
+  --font-family-main: 'Roboto', sans-serif; /* Exemplo, troque se quiser */
+  --font-size-xs: 0.75rem;  /* 12px */
+  --font-size-sm: 0.875rem; /* 14px */
+  --font-size-md: 1rem;     /* 16px (Base) */
+  --font-size-lg: 1.5rem;   /* 24px */
+  --font-size-xl: 2.25rem;  /* 36px */
+
+  /* PASSO 3: SISTEMA DE ESPAÇAMENTO (Modular 8px)
+  */
+  --space-1x: 8px;   /* (8px) */
+  --space-2x: 16px;  /* (8px * 2) */
+  --space-3x: 24px;  /* (8px * 3) */
+  --space-4x: 32px;  /* (8px * 4) */
+  --space-6x: 48px;  /* (8px * 6) */
+  --space-8x: 64px;  /* (8px * 8) */
+}

@@ -1,0 +1,81 @@
+/* Arquivo: _layout.css */
+
+/* 1. LEIAUTE PRINCIPAL (Usando Grid)
+   Isso força o rodapé a ficar "colado" no fim da página,
+   mesmo se o conteúdo for curto.
+*/
+body {
+  display: grid;
+  /* Define 3 linhas: cabeçalho, conteúdo (que estica), rodapé */
+  grid-template-rows: auto 1fr auto; 
+  min-height: 100vh; /* Altura mínima de 100% da tela */
+}
+
+/* Você pode usar tags semânticas no seu HTML 
+   (ou classes se preferir) 
+*/
+header {
+  grid-row: 1; /* Ocupa a primeira linha do grid do body */
+}
+
+main {
+  grid-row: 2; /* Ocupa a segunda linha (a que estica) */
+}
+
+footer {
+  grid-row: 3; /* Ocupa a terceira linha */
+}
+/* 2. SISTEMA DE GRID CUSTOMIZADO (12 Colunas) 
+*/
+
+/* "container" limita a largura do conteúdo e centraliza
+*/
+.container {
+  width: 90%; /* Usa 90% da largura da tela */
+  max-width: 1200px; /* Mas no máximo 1200px */
+  margin-left: auto;
+  margin-right: auto;
+  /* Adiciona um preenchimento lateral com nossas variáveis */
+  padding-left: var(--space-2x);
+  padding-right: var(--space-2x);
+}
+
+/* "row" é o nosso contêiner de grid de 12 colunas
+*/
+.row {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr); /* 12 colunas de tamanho igual */
+  gap: var(--space-3x); /* Espaço (24px) entre as colunas */
+}
+
+/* CLASSES DAS COLUNAS
+   (Vamos criar só algumas para desktop por enquanto,
+   vamos adicionar as de tablet/mobile na Fase 5)
+*/
+
+.col-1 { grid-column: span 1; }
+.col-2 { grid-column: span 2; }
+.col-3 { grid-column: span 3; }
+.col-4 { grid-column: span 4; }
+.col-5 { grid-column: span 5; }
+.col-6 { grid-column: span 6; }
+.col-7 { grid-column: span 7; }
+.col-8 { grid-column: span 8; }
+.col-9 { grid-column: span 9; }
+.col-10 { grid-column: span 10; }
+.col-11 { grid-column: span 11; }
+.col-12 { grid-column: span 12; }
+
+/* 3. FLEXBOX (para alinhamentos internos)
+   São classes "utilitárias" que você pode adicionar
+   quando precisar alinhar coisas.
+*/
+.d-flex {
+  display: flex;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.align-center {
+  align-items: center;
+}
